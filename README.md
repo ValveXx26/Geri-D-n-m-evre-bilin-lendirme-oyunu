@@ -1,0 +1,1 @@
+Bu yaptığım uygulama çevre bilinçlendirme ve eğitim amaçlı başladığım bir uygulama ama visual studionun yetersiz oyun desteğinden dolayı yarım kalan ama temelleri sağlam olan bir oyun kodlar yapay zeka tarafından düzenlenmiştir ve açıklama eklenmiştir
